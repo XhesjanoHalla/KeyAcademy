@@ -1,0 +1,9 @@
+C:\Users\user\Desktop\KeyAcademy\Backend\KeyAcademyBackend\KeyAcademyBackend\obj\Debug\net9.0\KeyAcademyBackend.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\KeyAcademy\Backend\KeyAcademyBackend\KeyAcademyBackend\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\user\Desktop\KeyAcademy\Backend\KeyAcademyBackend\KeyAcademyBackend\obj\Debug\net9.0\KeyAcademyBackend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\KeyAcademy\Backend\KeyAcademyBackend\KeyAcademyBackend\obj\Debug\net9.0\KeyAcademyBackend.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\KeyAcademy\Backend\KeyAcademyBackend\KeyAcademyBackend\obj\Debug\net9.0\KeyAcademyBackend.AssemblyInfo.cs
+C:\Users\user\Desktop\KeyAcademy\Backend\KeyAcademyBackend\KeyAcademyBackend\obj\Debug\net9.0\KeyAcademyBackend.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\KeyAcademy\Backend\KeyAcademyBackend\KeyAcademyBackend\obj\Debug\net9.0\KeyAcademyBackend.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\user\Desktop\KeyAcademy\Backend\KeyAcademyBackend\KeyAcademyBackend\obj\Debug\net9.0\KeyAcademyBackend.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\user\Desktop\KeyAcademy\Backend\KeyAcademyBackend\KeyAcademyBackend\obj\Debug\net9.0\KeyAcademyBackend.sourcelink.json

@@ -2,6 +2,8 @@
 {
     public class EventService
     {
+        //private readonly AppDbContext _context;
+
         // To be handled
         //Create Events
         //Edit Events
