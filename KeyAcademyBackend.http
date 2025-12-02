@@ -1,0 +1,6 @@
+@KeyAcademyBackend_HostAddress = http://localhost:5115
+
+GET {{KeyAcademyBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
