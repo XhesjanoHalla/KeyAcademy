@@ -1,6 +1,7 @@
 ﻿using KeyAcademyBackend.DTOs.Requests;
 using KeyAcademyBackend.DTOs.Responses;
 using KeyAcademyBackend.Services.Events.Interfaces;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace KeyAcademyBackend.Controllers
@@ -16,6 +17,7 @@ namespace KeyAcademyBackend.Controllers
         }
 
         [HttpPost]
+        [Authorize]
         public async Task<IActionResult> CreateEvent(CreateEventRequest request)
         {
             var adminUserId = Guid.Parse(User.FindFirst("userId")?.Value ?? Guid.Empty.ToString());

@@ -12,7 +12,7 @@ namespace KeyAcademyBackend.Services.Audit.Implementations
         {
             _context = context;
         }
-        public async Task LogEventAsync(Guid eventId,Guid adminUserId, string actionType, string description)
+        public Task LogEventAsync(Guid eventId,Guid adminUserId, string actionType, string description)
         {
             var auditLog = new EventAuditLog
             {
@@ -24,7 +24,8 @@ namespace KeyAcademyBackend.Services.Audit.Implementations
                 Description = description
             };
             _context.EventAuditLogs.Add(auditLog);
-            await _context.SaveChangesAsync();
+            return Task.CompletedTask; // Perdoret per mos ti ber save changes dhe kur behet fail thirrja e logut ndaj bejm save contextin dhe 
+                                       // i ruajm te dyja kur tasku te kompletohet keshtu heqim kohen e rount trip-it ne db
         }
     }
 }
