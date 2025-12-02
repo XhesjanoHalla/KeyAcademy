@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KeyAcademyBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+da0e81c158dfee69202089127fd823c38e0a3c8a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+943fea98b2bd6257a327bd82197d931ad5a495e5")]
 [assembly: System.Reflection.AssemblyProductAttribute("KeyAcademyBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KeyAcademyBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

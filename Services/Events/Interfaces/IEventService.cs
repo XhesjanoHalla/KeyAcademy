@@ -5,7 +5,7 @@ namespace KeyAcademyBackend.Services.Events.Interfaces
 {
     public interface IEventService
     {
-        Task<EventDTO> CreateEventAsync(CreateEventRequest request);
+        Task<EventDTO> CreateEventAsync(CreateEventRequest request,Guid adminUserId);
         Task<EventDTO> UpdateEventAsync(Guid eventId, UpdateEventRequest request);
         Task<bool> DeleteEventAsync(Guid eventId);
         Task<EventDTO> GetEventByIdAsync(Guid eventId);

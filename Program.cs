@@ -1,5 +1,7 @@
 using KeyAcademyBackend.Data;
 using KeyAcademyBackend.Identity;
+using KeyAcademyBackend.Services.Audit.Implementations;
+using KeyAcademyBackend.Services.Audit.Interfaces;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
@@ -23,7 +25,7 @@ builder.Services.AddIdentity<ApplicationUser, ApplicationRole>(options =>
 .AddDefaultTokenProviders();
 
 // Add services to the container.
-
+builder.Services.AddScoped<IAuditLogger, AuditLogger>();
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();

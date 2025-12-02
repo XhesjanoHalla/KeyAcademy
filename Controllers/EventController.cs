@@ -1,4 +1,5 @@
 ﻿using KeyAcademyBackend.DTOs.Requests;
+using KeyAcademyBackend.DTOs.Responses;
 using KeyAcademyBackend.Services.Events.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
@@ -17,8 +18,17 @@ namespace KeyAcademyBackend.Controllers
         [HttpPost]
         public async Task<IActionResult> CreateEvent(CreateEventRequest request)
         {
-            var created = await _eventService.CreateEventAsync(request);
-            return CreatedAtAction(nameof(GetEvent), new { eventId = created.EventId }, created);
+            var adminUserId = Guid.Parse(User.FindFirst("userId")?.Value ?? Guid.Empty.ToString());
+            var created = await _eventService.CreateEventAsync(request,adminUserId);
+            var response = new EventDTO
+            {
+                EventId = created.EventId,
+                Title = created.Title,
+                Description = created.Description,
+                StartDate = created.StartDate,
+                EndDate = created.EndDate
+            };
+            return CreatedAtAction(nameof(GetEvent), new { eventId = created.EventId }, response);
         }
 
         [HttpGet("{eventId:guid}")]
